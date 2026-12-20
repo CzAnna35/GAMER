@@ -4,6 +4,10 @@ html {
     background-image: url(D_szgjatekok/kepek/black.png);
 }
 
+img {
+    width: 100%;
+}
+
 header, nav, article, footer, ul {
     box-sizing: border-box;
     margin: 0px;
@@ -38,9 +42,10 @@ nav {
         grid-template-columns: max-content max-content;
         list-style: none;
         list-style-position: inside;
+        border-bottom: 5px solid gray;
         li {
-            border: 2px solid black;
-            padding: 10px;
+            padding: 15px;
+            border-right: 1px solid beige;
         }
         a {
             text-decoration: none;
