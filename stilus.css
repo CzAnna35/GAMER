@@ -8,7 +8,7 @@ img {
     width: 100%;
 }
 
-header, nav, article, footer, ul {
+header, nav, article, footer {
     box-sizing: border-box;
     margin: 0px;
     padding: 0px;
@@ -43,6 +43,8 @@ nav {
         list-style: none;
         list-style-position: inside;
         border-bottom: 5px solid gray;
+        margin: 0px;
+        padding: 0px;
         li {
             padding: 15px;
             border-right: 1px solid beige;
@@ -60,8 +62,32 @@ nav {
 
 article {
     grid-area: ar;
+    h1 {
+        padding: 10px;
+        font-size: 15pt;
+    }
+    p {
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 10pt;
+        text-align: justify;
+        img {
+            float: right;
+            width: 30%;
+            padding: 10px;
+        }
+    }
+    ul {
+        list-style: square;
+    }
 }
 
 footer {
     grid-area: f;
+    text-align: center;
+    background-color: rgb(230, 149, 1);
+    p {
+        margin: 0px;
+        padding: 0px;
+    }
 }
