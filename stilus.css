@@ -4,7 +4,7 @@ html {
     background-image: url(D_szgjatekok/kepek/black.png);
 }
 
-header, nav, article, footer {
+header, nav, article, footer, ul {
     box-sizing: border-box;
     margin: 0px;
     padding: 0px;
@@ -32,6 +32,25 @@ header {
 
 nav {
     grid-area: n;
+    background-color: rgb(27, 27, 27);
+    ul {
+        display: grid;
+        grid-template-columns: max-content max-content;
+        list-style: none;
+        list-style-position: inside;
+        li {
+            border: 2px solid black;
+            padding: 10px;
+        }
+        a {
+            text-decoration: none;
+            font-weight: bold;
+            color: beige;
+        }
+        li:hover {
+            background-color: rgb(187, 121, 0);
+        }
+    }
 }
 
 article {
