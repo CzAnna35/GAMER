@@ -4,14 +4,48 @@ html {
     background-image: url(D_szgjatekok/kepek/black.png);
 }
 
-img {
-    width: 100%;
-}
-
 header, nav, article, footer {
     box-sizing: border-box;
     margin: 0px;
     padding: 0px;
+}
+
+img {
+    width: 100%;
+}
+
+table, tr, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+table {
+    margin: 10px;
+}
+
+th {
+    width: max-content;
+    text-align: center;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+td {
+    padding-right: 20px;
+    text-align: left;
+    font-size: 10pt;
+}
+
+tr:hover {
+    background-color: rgb(230, 149, 1);
+}
+
+tr:nth-child(even) {
+    background-color: rgb(194, 194, 194);
+}
+
+tr:nth-child(even):hover {
+    background-color: rgb(230, 149, 1);
 }
 
 main {
@@ -24,7 +58,7 @@ main {
     width: 90%;
     max-width: 900px;
     margin: auto;
-    background-color: rgb(173, 173, 173);
+    background-color: rgb(156, 156, 156);
 }
 
 header {
