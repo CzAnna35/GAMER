@@ -91,3 +91,12 @@ footer {
         padding: 0px;
     }
 }
+
+@media screen and (max-width: 700px) {
+    nav ul {
+        grid-template-columns: max-content;
+        li {
+            border-bottom: 1px solid beige;
+        }
+    }
+}
